@@ -1,4 +1,4 @@
-#IKEA_Sales_Analysis_Project
+# IKEA_Sales_Analysis_Project
 
 ## Project Overview
 An end-to-end retail customer analytics project using SQL Server, Python, and Power BI to analyze sales performance, customer behaviour, revenue trends, and customer segmentation.
