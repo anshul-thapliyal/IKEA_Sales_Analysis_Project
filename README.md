@@ -8,7 +8,7 @@ An end-to-end retail customer analytics project using SQL Server, Python, and Po
 - Python (Pandas)
 - Jupyter Notebook
 - Power BI
-- 
+
 ## Project Workflow
 1. **SQL:** Data quality checks, duplicate removal, and data cleaning.
 2. **Python:** RFM analysis using Recency, Frequency, and Monetary values.
